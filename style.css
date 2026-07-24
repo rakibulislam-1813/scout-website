@@ -1,0 +1,64 @@
+body{
+    background:#F5F7F5;
+    color:#1E293B;
+}
+
+header{
+    background:#006838;
+}
+
+.logo h2{
+    color:#F4C300;
+}
+
+.logo p{
+    color:#ffffff;
+}
+
+nav ul li a{
+    color:#ffffff;
+}
+
+nav ul li a:hover{
+    background:#F4C300;
+    color:#006838;
+}
+
+.active{
+    background:#F4C300;
+    color:#006838 !important;
+}
+
+.btn{
+    background:#F4C300;
+    color:#006838;
+}
+
+.btn:hover{
+    background:#006838;
+    color:#ffffff;
+}
+
+.page-banner{
+    background:linear-gradient(135deg,#006838,#008B45);
+}
+
+.card{
+    border-top:5px solid #F4C300;
+}
+
+.card i{
+    color:#006838;
+}
+
+.card h3{
+    color:#006838;
+}
+
+footer{
+    background:#004D2A;
+}
+
+footer strong{
+    color:#F4C300;
+}
